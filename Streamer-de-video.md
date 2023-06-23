@@ -1,6 +1,7 @@
 Para iniciar con el streamer de video vamos a tener en cuenta que protocolos vamos a utilizar.
 
-![as](https://www.google.com/url?sa=i&url=https%3A%2F%2Fes.pngtree.com%2Ffreepng%2Fhi-tech-cyber-style-streamer-live-streaming-label-sign_5526697.html&psig=AOvVaw3KNhLiJ7b6FnH7RC5IjxDV&ust=1687586796708000&source=images&cd=vfe&ved=0CA4QjRxqFwoTCLidofnc2P8CFQAAAAAdAAAAABAE)
+![image](https://github.com/vision-cruz/.github/assets/7370358/96ea4e14-bd0b-492c-8ddf-c17ac0bd876f)
+
 
 - Real Time Messaging Protocol `(RTMP)`  - Protocolo del stream desde OBS/vMix
 
