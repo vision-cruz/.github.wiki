@@ -34,4 +34,4 @@ Estos son los demos, una vez iniciemos los diseñadores realizaran una actualiza
 Conforme avancemos este documento sera modificado paso a paso para explicar el funcionamiento completo de la app.
 
 
-[Para ver la configuracion del live server dar click aqui](Configuracion-de-streaming)
+[Para ver la configuracion del live server dar click aqui](Streamer-de-video)
