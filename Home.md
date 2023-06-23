@@ -20,6 +20,7 @@ Este sistema es una herramienta indespensable para lograr un manejo eficiente de
 - [Linux server](https://ubuntu.com/)
 - [Ci/Cd](https://resources.github.com/ci-cd/)
 - [OBS](https://obsproject.com/)/[VMix](https://www.vmix.com/)
+- [HLS](https://developer.apple.com/streaming/)
 
 
 ## Beneficios
