@@ -2,7 +2,7 @@
 #
 1. Configuración [OBS](https://obsproject.com/)/[VMix](https://www.vmix.com/)
 
-[OBS](https://obsproject.com/)/[VMix](https://www.vmix.com/): OBS (Open Broadcaster Software) y VMix son aplicaciones de producción de video en vivo. Pueden capturar video y audio de diversas fuentes, aplicar efectos y transiciones, y luego enviar la salida Configuración, incluido un servidor RTMP.
+[OBS](https://obsproject.com/)/[VMix](https://www.vmix.com/): [OBS](https://obsproject.com/) (Open Broadcaster Software) y [VMix](https://www.vmix.com/) son aplicaciones de producción de video en vivo. Pueden capturar video y audio de diversas fuentes, aplicar efectos y transiciones, y luego enviar la salida Configuración, incluido un servidor RTMP.
 
     Para configurar OBS/VMix, debes seleccionar las fuentes de entrada de video y audio, ajustar la calidad de la transmisión y establecer la dirección de tu servidor RTMP como destino de la transmisión.
 #
