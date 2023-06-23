@@ -19,7 +19,8 @@ Para iniciar con el streamer de video vamos a tener en cuenta que protocolos vam
 
 # Requerimientos
 
-![image](https://github.com/vision-cruz/.github/assets/7370358/f8bad87c-7587-482f-9dd7-01655a040716)
+![image](https://github.com/vision-cruz/.github/assets/7370358/5310cb5e-17f2-49a4-b341-35fd023fbbf5)
+
 
 Un servidor con ip publica con [Docker](https://www.docker.com/) instalado.
 
