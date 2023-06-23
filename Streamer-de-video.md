@@ -26,6 +26,11 @@ Un servidor con ip publica con [Docker](https://www.docker.com/) instalado.
 
 # Instalacion
 
+![image](https://github.com/vision-cruz/.github/assets/7370358/c6f80aae-edfd-4bc4-83a1-fa008fc9e574)
+
+
 [Configuracion de streaming](Configuracion-de-streaming)
+
+
 
 No te olvides de revisar la instalacion. 
