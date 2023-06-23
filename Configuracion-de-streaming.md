@@ -10,7 +10,7 @@
 
  
     httpsRTMP
-    Para utilizar [Nginx](https://www.nginx.com/) con RTMP, primero debes instalar el módulo RTMP y luego configurar Nginx para aceptar conexiones RTMP. Esto generalmente implica agregar una sección "rtmp" en tu archivo de configuración de [Nginx](https://www.nginx.com/).
+    Para utilizar [Nginx](https://www.nginx.com/) con RTMP, primero debes instalar el módulo [RTMP](https://restream.io/blog/rtmp-streaming/#:~:text=What%20is%20RTMP%3F,television%20and%20internet%20phone%20services.) y luego configurar Nginx para aceptar conexiones RTMP. Esto generalmente implica agregar una sección "rtmp" en tu archivo de configuración de [Nginx](https://www.nginx.com/).
 #
 3. Transmisión RTMP: Una vez que OBS/VMix y Nginx están configurados correctamente, puedes comenzar a transmitir. OBS/VMix codificará el video y audio en tiempo real y enviará la transmisión a [Nginx](https://www.nginx.com/) usando RTMP.
 #
