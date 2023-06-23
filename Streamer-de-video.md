@@ -23,6 +23,6 @@ Un servidor con ip publica con [Docker](https://www.docker.com/) instalado.
 
 # Instalacion
 
-[Aqui te mostramos la instalacion](./configuracion.md)
+[Streamer de video](https://github.com/vision-cruz/.github/wiki/Streamer-de-video)
 
 No te olvides de revisar la instalacion. 
