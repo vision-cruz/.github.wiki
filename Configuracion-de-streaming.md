@@ -20,4 +20,4 @@
 
 #
 
-5. Visualización de la transmisión en vivo: Los clientes (por ejemplo, navegadores web) pueden ver la transmisión en vivo solicitando el archivo m3u8 y los segmentos de video asociados desde Nginx a través de [HTTP](https://en.wikipedia.org/wiki/HTTP). La mayoría de los navegadores modernos pueden reproducir transmisiones HLS directamente, pero en algunos casos, puedes necesitar un reproductor de video compatible con HLS, como video.js o hls.js.
+5. Visualización de la transmisión en vivo: Los clientes (por ejemplo, navegadores web) pueden ver la transmisión en vivo solicitando el archivo [m3u8](https://docs.fileformat.com/audio/m3u8/) y los segmentos de video asociados desde Nginx a través de [HTTP](https://en.wikipedia.org/wiki/HTTP). La mayoría de los navegadores modernos pueden reproducir transmisiones HLS directamente, pero en algunos casos, puedes necesitar un reproductor de video compatible con HLS, como video.js o hls.js.
