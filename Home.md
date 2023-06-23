@@ -19,6 +19,7 @@ Este sistema es una herramienta indespensable para lograr un manejo eficiente de
 - [JSON](https://www.json.org/json-en.html)
 - [Linux server](https://ubuntu.com/)
 - [Ci/Cd](https://resources.github.com/ci-cd/)
+- [OBS](https://obsproject.com/)/[VMix](https://www.vmix.com/)
 
 
 ## Beneficios
