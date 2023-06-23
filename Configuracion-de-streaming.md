@@ -16,7 +16,7 @@
 #
 4. Transmisión [HLS](https://developer.apple.com/streaming/) desde Nginx: [HLS](https://developer.apple.com/streaming/) (HTTP Live Streaming) es un protocolo de transmisión de video basado en HTTP. Es ampliamente compatible con una variedad de dispositivos y navegadores. El módulo [RTMP](https://restream.io/blog/rtmp-streaming/#:~:text=What%20is%20RTMP%3F,television%20and%20internet%20phone%20services.) de Nginx puede convertir la transmisión [RTMP](https://restream.io/blog/rtmp-streaming/#:~:text=What%20is%20RTMP%3F,television%20and%20internet%20phone%20services.) en [HLS](https://developer.apple.com/streaming/).
 
-    Para hacer esto, debes configurar una aplicación en tu bloque de configuración [RTMP](https://restream.io/blog/rtmp-streaming/#:~:text=What%20is%20RTMP%3F,television%20and%20internet%20phone%20services.) para grabar y segmentar el video en un formato compatible con [HLS](https://developer.apple.com/streaming/). Estos segmentos, junto con un archivo de lista de reproducción (m3u8), se pueden servir a través de Nginx como una transmisión en vivo en formato HLS.
+    Para hacer esto, debes configurar una aplicación en tu bloque de configuración [RTMP](https://restream.io/blog/rtmp-streaming/#:~:text=What%20is%20RTMP%3F,television%20and%20internet%20phone%20services.) para grabar y segmentar el video en un formato compatible con [HLS](https://developer.apple.com/streaming/). Estos segmentos, junto con un archivo de lista de reproducción (m3u8), se pueden servir a través de Nginx como una transmisión en vivo en formato [HLS](https://developer.apple.com/streaming/).
 
 #
 
