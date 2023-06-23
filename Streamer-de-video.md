@@ -21,6 +21,6 @@ Un servidor con ip publica con [Docker](https://www.docker.com/) instalado.
 
 # Instalacion
 
-[Streamer de video](Streamer-de-video)
+[Configuracion de streaming](Configuracion-de-streaming)
 
 No te olvides de revisar la instalacion. 
