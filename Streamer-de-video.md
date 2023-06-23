@@ -1,5 +1,3 @@
-# Streamer de video
-
 Para iniciar con el streamer de video vamos a tener en cuenta que protocolos vamos a utilizar.
 
 - Real Time Messaging Protocol `(RTMP)`  - Protocolo del stream desde OBS/vMix
