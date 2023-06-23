@@ -6,13 +6,13 @@
 
     Para configurar OBS/VMix, debes seleccionar las fuentes de entrada de video y audio, ajustar la calidad de la transmisión y establecer la dirección de tu servidor RTMP como destino de la transmisión.
 #
-2. Configuración del servidor Nginx con módulo RTMP: Nginx es un servidor web popular que puede ser extendido con un módulo RTMP para recibir y manejar transmisiones de video en vivo. RTMP (Real-Time Messaging Protocol) es un protocolo diseñado para la transmisión de video y audio en tiempo real.
+2. Configuración del servidor [Nginx](https://www.nginx.com/) con módulo RTMP: Nginx es un servidor web popular que puede ser extendido con un módulo RTMP para recibir y manejar transmisiones de video en vivo. RTMP (Real-Time Messaging Protocol) es un protocolo diseñado para la transmisión de video y audio en tiempo real.
 
  
     httpsRTMP
-    Para utilizar Nginx con RTMP, primero debes instalar el módulo RTMP y luego configurar Nginx para aceptar conexiones RTMP. Esto generalmente implica agregar una sección "rtmp" en tu archivo de configuración de Nginx.
+    Para utilizar [Nginx](https://www.nginx.com/) con RTMP, primero debes instalar el módulo RTMP y luego configurar Nginx para aceptar conexiones RTMP. Esto generalmente implica agregar una sección "rtmp" en tu archivo de configuración de [Nginx](https://www.nginx.com/).
 #
-3. Transmisión RTMP: Una vez que OBS/VMix y Nginx están configurados correctamente, puedes comenzar a transmitir. OBS/VMix codificará el video y audio en tiempo real y enviará la transmisión a Nginx usando RTMP.
+3. Transmisión RTMP: Una vez que OBS/VMix y Nginx están configurados correctamente, puedes comenzar a transmitir. OBS/VMix codificará el video y audio en tiempo real y enviará la transmisión a [Nginx](https://www.nginx.com/) usando RTMP.
 #
 4. Transmisión HLS desde Nginx: HLS (HTTP Live Streaming) es un protocolo de transmisión de video basado en HTTP. Es ampliamente compatible con una variedad de dispositivos y navegadores. El módulo RTMP de Nginx puede convertir la transmisión RTMP en HLS.
 
