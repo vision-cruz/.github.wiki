@@ -14,7 +14,7 @@
 #
 3. Transmisión RTMP: Una vez que OBS/VMix y Nginx están configurados correctamente, puedes comenzar a transmitir. OBS/VMix codificará el video y audio en tiempo real y enviará la transmisión a [Nginx](https://www.nginx.com/) usando [RTMP](https://restream.io/blog/rtmp-streaming/#:~:text=What%20is%20RTMP%3F,television%20and%20internet%20phone%20services.).
 #
-4. Transmisión HLS desde Nginx: HLS (HTTP Live Streaming) es un protocolo de transmisión de video basado en HTTP. Es ampliamente compatible con una variedad de dispositivos y navegadores. El módulo RTMP de Nginx puede convertir la transmisión [RTMP](https://restream.io/blog/rtmp-streaming/#:~:text=What%20is%20RTMP%3F,television%20and%20internet%20phone%20services.) en HLS.
+4. Transmisión HLS desde Nginx: HLS (HTTP Live Streaming) es un protocolo de transmisión de video basado en HTTP. Es ampliamente compatible con una variedad de dispositivos y navegadores. El módulo [RTMP](https://restream.io/blog/rtmp-streaming/#:~:text=What%20is%20RTMP%3F,television%20and%20internet%20phone%20services.) de Nginx puede convertir la transmisión [RTMP](https://restream.io/blog/rtmp-streaming/#:~:text=What%20is%20RTMP%3F,television%20and%20internet%20phone%20services.) en HLS.
 
     Para hacer esto, debes configurar una aplicación en tu bloque de configuración [RTMP](https://restream.io/blog/rtmp-streaming/#:~:text=What%20is%20RTMP%3F,television%20and%20internet%20phone%20services.) para grabar y segmentar el video en un formato compatible con HLS. Estos segmentos, junto con un archivo de lista de reproducción (m3u8), se pueden servir a través de Nginx como una transmisión en vivo en formato HLS.
 
